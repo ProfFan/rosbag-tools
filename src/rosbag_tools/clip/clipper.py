@@ -169,7 +169,7 @@ class BagClipper:
                     conn.topic,
                     conn.msgtype,
                     conn.msgdef,
-                    conn.md5sum,
+                    conn.digest,
                     ext.callerid,
                     ext.latching,
                 )
